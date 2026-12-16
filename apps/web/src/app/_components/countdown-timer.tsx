@@ -50,7 +50,7 @@ export const CountdownTimer = () => {
   if (remainingTime === 0 || releaseDate > december25th2023) {
     return (
       <>
-        <p className="text-center text-xl font-semibold">Thats a wrap! See you next year!</p>
+        <p className="text-center text-xl font-semibold">That's a wrap! See you next year!</p>
         <p className="text-center text-xl font-semibold">
           <Image src="/aot/santa_dead.png" width={200} height={200} alt="" className="" />
         </p>
