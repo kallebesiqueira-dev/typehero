@@ -111,7 +111,7 @@ Once the server is running you can seed and sync data
 
 ### Make Yourself an Admin
 
-1. Ensure you have logged into your local instance atleast once
+1. Ensure you have logged into your local instance at least once
 2. Run `pnpm db:studio` - to open [Prisma Studio](https://www.prisma.io/docs/concepts/components/prisma-studio)
 
    ![prisma studio](./media/prisma-studio-models.png)
