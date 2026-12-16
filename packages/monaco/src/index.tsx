@@ -74,7 +74,7 @@ export function CodePanel(props: CodePanelProps) {
   const [userEditorState, setUserEditorState] = useState<monaco.editor.IStandaloneCodeEditor>();
   const [monacoInstance, setMonacoInstance] = useState<typeof monaco_editor>();
 
-  // validators will come from metatadata but for now this is fine
+  // validators will come from metadata but for now this is fine
   // ex: challenge.validator
   function validator(code: string) {
     if (props.challenge.slug !== '2024-10') return;
