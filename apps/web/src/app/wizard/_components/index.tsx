@@ -142,7 +142,7 @@ export function Wizard() {
 
   return (
     <div className="flex h-full flex-col gap-4 pb-4 pt-4 lg:gap-6 lg:pb-8">
-      {/* we cant nest this in the form because it causes the editor to resize inifinitely hence the onSubmit(wtf..) */}
+      {/* we cant nest this in the form because it causes the editor to resize infinitely hence the onSubmit(wtf..) */}
       <Steps current={step} onChange={(idx) => setStep(idx)} steps={steps} />
       {rendered ? (
         <Form {...form}>
